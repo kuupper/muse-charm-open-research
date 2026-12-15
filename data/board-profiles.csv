@@ -1,0 +1,31 @@
+overlay,product.hardware.sku,hw.deviceid,overlay_oem_id,non_identity_sha256,nodes,properties_except_identity,thermal_trio
+solvang-sip-overlay.dtbo,,,0xff,38b7e22d8ccdc9505b50f1eea0bc4ce299df856cc3147032b10b37017306a5ea,2888,11343,False
+solvang-sip2-overlay.dtbo,,,0xfe,3b4fed8015f5d471e68dbab637b0c6b7cb24cecfe6a7a7d67eea27ca24f07f78,2889,11347,False
+solvang-ff-proto0.0.0-overlay.dtbo,Solvang FF P0.0,P0_FF,0x30,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-proto0.1.0-overlay.dtbo,Solvang FF P0.1,P0_FF,0x31,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-proto1.0.0-overlay.dtbo,Solvang FF P1.0,P1_FF,0x35,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-proto1.1.0-overlay.dtbo,Solvang FF P1.1,P1_FF,0x41,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ned-proto0.1.0-overlay.dtbo,Solvang NED 0.1.0,DEV0,0x32,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ned-proto0.1.1-overlay.dtbo,Solvang NED 0.1.1,DEV0,0x33,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ff-proto1.1.1-overlay.dtbo,Solvang FF P1.1.1,P1_FF,0x42,275b39e1f7a72fd6361f40b3001bc7eee1f8affbf809b148396fedff3e199e5d,2888,11343,False
+solvang-ff-proto1.1.2-overlay.dtbo,Solvang FF P1.1.2,P1_FF,0x43,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ned-proto1.0.0-overlay.dtbo,Solvang ned P1.0.0,DEV0,0x36,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ned-proto1.0.1-overlay.dtbo,Solvang ned P1.0.1,DEV1,0x37,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ned-proto1.0.2-overlay.dtbo,Solvang ned P1.0.2,DEV1,0x38,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-benchtop-proto0.1-overlay.dtbo,Solvang NED 0.1.2,DEV0,0x34,a1e15f517e618ad78dce7fa68db2fbde2de10af922b15abdc6ad55e9e6978f1f,2888,11344,False
+solvang-benchtop-proto1.0.0-overlay.dtbo,Solvang benchtop 1.0.0,DEV1,0x39,a1e15f517e618ad78dce7fa68db2fbde2de10af922b15abdc6ad55e9e6978f1f,2888,11344,False
+solvang-benchtop-proto1.0.1-overlay.dtbo,Solvang benchtop 1.0.1,DEV1,0x40,a1e15f517e618ad78dce7fa68db2fbde2de10af922b15abdc6ad55e9e6978f1f,2888,11344,False
+solvang-benchtop-evt1.0.0-overlay.dtbo,Solvang EVT 1.0.0 BenchTop,EVT_BenchTop,0x44,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ned-evt1.0.0-overlay.dtbo,Solvang EVT 1.0.0 NED,EVT_NED,0x45,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ff-evt1.0.0-overlay.dtbo,Solvang EVT 1.0.0 FF,EVT_FF,0x46,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-evt1.0.1-overlay.dtbo,Solvang EVT 1.0.1 FF,EVT_FF,0x47,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-evt1.0.2-overlay.dtbo,Solvang EVT 1.0.2 FF,EVT_FF,0x48,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-evt1.0.3-overlay.dtbo,Solvang EVT 1.0.3 FF,EVT_FF,0x49,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-smt-dvt-overlay.dtbo,,,0xfd,2b5ace17cbaeadead12e05a5bf217f7886ccd95671310b55c305012aeb6d5b13,2888,11344,False
+solvang-ff-dvt1.0.0-overlay.dtbo,Solvang DVT 1.0.0 FF,DVT_FF,0x4d,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-dvt1.0.1-overlay.dtbo,Solvang DVT 1.0.1 FF,DVT_FF,0x4e,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ff-dvt1.0.2-overlay.dtbo,Solvang DVT 1.0.2 FF,DVT_FF,0x4f,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True
+solvang-ned-dvt1.0.0-overlay.dtbo,Solvang DVT 1.0.0 NED,DVT_NED,0x4a,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ned-dvt1.0.1-overlay.dtbo,Solvang DVT 1.0.1 NED,DVT_NED,0x4b,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ned-dvt1.0.2-overlay.dtbo,Solvang DVT 1.0.2 NED,DVT_NED,0x4c,c2fcf667b47eadf97c77910886c5eb22048cec43648de23d62bbdf9da5dbbc1f,2888,11343,False
+solvang-ff-pvt1.0.0-overlay.dtbo,Solvang PVT 1.0.0 FF,PVT_FF,0x50,d4d680d23d3ee48f9345b5b1b05260c0012cc7f08a2b6e328d39c8622eb51531,2917,11422,True

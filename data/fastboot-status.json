@@ -1,0 +1,59 @@
+{
+  "observed_date_pacific": "2026-12-12",
+  "observation_windows_pacific": [
+    "15:05",
+    "15:18",
+    "16:07",
+    "16:11",
+    "16:12"
+  ],
+  "scope": "Read-only allowlisted Fastboot getvar observations on a single retail Meta Muse Charm (6VA). Serial numbers, QR data, and USB port paths redacted.",
+  "reported_device_labels": {
+    "model_elabel": "6VA",
+    "fcc_id": "2AGOZ-6VA",
+    "hardware_revision_ui": "V2",
+    "storage_ui": "64 GB",
+    "software_version_ui": "20000.4700.5520",
+    "companion_app_version_labels": [
+      "v2",
+      "2.0.1.327.562"
+    ]
+  },
+  "bootloader_variables": {
+    "product": "solvang",
+    "variant": "SW6 EMMC",
+    "hw-revision": "10000",
+    "is-userspace": "no",
+    "unlocked": "no",
+    "get_unlock_ability_before_phone_dev_mode": "0",
+    "get_unlock_ability_after_phone_dev_mode": "0",
+    "secure": "yes",
+    "version-bootloader": null,
+    "slot-count": "2",
+    "current-slot": "b",
+    "has-slot:boot": "yes",
+    "snapshot-update-status": "none",
+    "slot-a": {
+      "slot-successful:a": "yes",
+      "slot-unbootable:a": "yes",
+      "slot-retry-count:a": "6"
+    },
+    "slot-b": {
+      "slot-successful:b": "yes",
+      "slot-unbootable:b": "no",
+      "slot-retry-count:b": "6"
+    },
+    "sku": {
+      "reply": "getvar:sku FAILED (remote: 'GetVar Variable Not found')",
+      "classification": "variable not found",
+      "host_exit": 0
+    },
+    "has-slot:recovery": {
+      "value": null,
+      "device_failure_marker": true,
+      "classification": "device reports variable not found or unsupported",
+      "host_exit": 0
+    }
+  },
+  "safety_note": "Slot A is marked unbootable=yes despite successful=yes. Preserve Slot B selected and do not treat Slot A as a fallback."
+}

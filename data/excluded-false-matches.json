@@ -1,0 +1,73 @@
+{
+  "checked_date": "2026-12-12",
+  "target_excluded_against": "Retail Meta Muse Charm (6VA / solvang / SW6100 / Android 16 / build 20000.4700.5520)",
+  "note": "Projects and archive entries below share similar names, circular UI aesthetics, or Muse ecosystem terminology, but target unrelated hardware and cannot be flashed to retail 6VA.",
+  "false_matches": [
+    {
+      "identifier": "facebookincubator/muse-gadget-sdk",
+      "url": "https://github.com/facebookincubator/muse-gadget-sdk",
+      "actual_hardware": "DIY ESP32, Linux, and Zephyr development boards (25 web-flasher board profiles via Web Serial)",
+      "reason_excluded": "DIY gadget SDK rather than retail 6VA Charm bootloader or firmware target."
+    },
+    {
+      "identifier": "lipesouzalima/muse-charm-175c-ota",
+      "url": "https://github.com/lipesouzalima/muse-charm-175c-ota/releases",
+      "actual_hardware": "Waveshare ESP32-S3-Touch-AMOLED-1.75C (board identifier waveshare_s3_175c)",
+      "reason_excluded": "ESP32-S3 firmware manifests and binaries verified incompatible with Qualcomm solvang."
+    },
+    {
+      "identifier": "dayvson/muse-charm-apps",
+      "url": "https://github.com/dayvson/muse-charm-apps",
+      "actual_hardware": "Waveshare ESP32-S3-Touch-AMOLED-1.75C (466x466 round AMOLED)",
+      "reason_excluded": "ESP32-S3 Lua launcher and native apps for Waveshare board, not retail 6VA."
+    },
+    {
+      "identifier": "EazyLee30/muse-charm",
+      "url": "https://github.com/EazyLee30/muse-charm/releases",
+      "actual_hardware": "Waveshare ESP32-S3-RLCD-4.2 (filenames include rlcd42)",
+      "reason_excluded": "ESP32-S3 factory binaries for unrelated reflective LCD hardware."
+    },
+    {
+      "identifier": "mscat-app/muse-charm-research",
+      "url": "https://github.com/mscat-app/muse-charm-research",
+      "actual_hardware": "DT Ultra 4 Pro smartwatch (Actions ATS3085S MCU)",
+      "reason_excluded": "Unrelated smartwatch SoC and recovery tooling."
+    },
+    {
+      "identifier": "alexsludds/opencharm",
+      "url": "https://github.com/alexsludds/opencharm",
+      "actual_hardware": "LOKMAT APPLLP 4 Pro watch (Android 8.1) speaking muse-gadget-sdk protocol",
+      "reason_excluded": "Android 8.1 watch launcher acting as a community gadget, not retail 6VA."
+    },
+    {
+      "identifier": "opencharm-labs/opencharm",
+      "url": "https://github.com/opencharm-labs/opencharm/blob/main/OPENCHARM.md",
+      "actual_hardware": "Waveshare ESP32-S3 board",
+      "reason_excluded": "DIY ESP32-S3 project, not Qualcomm solvang."
+    },
+    {
+      "identifier": "henryleonardv/DFR1221-MuseCharm",
+      "url": "https://github.com/henryleonardv/DFR1221-MuseCharm",
+      "actual_hardware": "DFRobot 1.85-inch display board",
+      "reason_excluded": "Microcontroller development board, not retail 6VA."
+    },
+    {
+      "identifier": "kmnoh12/muse-charm-watch",
+      "url": "https://github.com/kmnoh12/muse-charm-watch/blob/HEAD/NOTES.md",
+      "actual_hardware": "Samsung Galaxy Watch8 demo project",
+      "reason_excluded": "Smartwatch demo, unrelated hardware."
+    },
+    {
+      "identifier": "cocaine.trade archive listings (greatwhite / eureka)",
+      "url": "https://cocaine.trade/Ray-Ban_Display_firmware",
+      "actual_hardware": "Meta Ray-Ban Display (greatwhite) and Meta Quest 3 (eureka)",
+      "reason_excluded": "Different Meta wearable and VR product codenames."
+    },
+    {
+      "identifier": "Google Play supported_devices.html Charm matches",
+      "url": "https://storage.googleapis.com/play_public/supported_devices.html",
+      "actual_hardware": "Motorola MB502 and HP Slate 7 VoiceTab Ultra",
+      "reason_excluded": "Legacy devices reusing the model name Charm."
+    }
+  ]
+}

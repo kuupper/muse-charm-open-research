@@ -1,0 +1,102 @@
+{
+  "revision": "3aeea8b288d2d93d8fdefa2be19d795468819870",
+  "git_entries": 183328,
+  "source": "vendor/qcom/opensource/mm-devicetree/hfi_core/vienna-hfi-core.dtsi",
+  "sha256": "5b9a31bd8feb8e4b12caac01300adeb5a81cccfdea58ef34948494401e594d36",
+  "named_targets": 13,
+  "scope": "Exact basename check ignoring case. Includes extensionless tokens. No search inside other packages or other branches.",
+  "touch_pattern_in_tree": [],
+  "targets": [
+    {
+      "node": "/soc/qcom,hfi-core",
+      "property": "qcom,fw_image_name",
+      "name": "dcp.mbn",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/qcom,ipa@3e00000",
+      "property": "firmware-names",
+      "name": "ipa_fws",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/qcom,ipa_fws",
+      "property": "qcom,firmware-name",
+      "name": "ipa_fws",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/qcom,pmic_glink/qcom,battery_charger",
+      "property": "qcom,wireless-fw-name",
+      "name": "cps4019.bin",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/qcom,vidc@aa00000",
+      "property": "vidc,firmware-name",
+      "name": "venus_v7_3",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-adsp@03000000",
+      "property": "firmware-name",
+      "name": "adsp.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-adsp@03000000",
+      "property": "firmware-name",
+      "name": "adsp_dtb.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-adsp@03000000",
+      "property": "subdev-firmware-name",
+      "name": "lpai_am_p1.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-adsp@03000000",
+      "property": "subdev-firmware-name",
+      "name": "lpai_wm_edbv0_1.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-cdsp@32300000",
+      "property": "firmware-name",
+      "name": "cdsp.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-cdsp@32300000",
+      "property": "firmware-name",
+      "name": "cdsp_dtb.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-mss@04080000",
+      "property": "firmware-name",
+      "name": "modem.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    },
+    {
+      "node": "/soc/remoteproc-mss@04080000",
+      "property": "firmware-name",
+      "name": "modem_dtb.mdt",
+      "boards": 30,
+      "basename_in_source": []
+    }
+  ]
+}

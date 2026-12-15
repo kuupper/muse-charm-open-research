@@ -1,0 +1,322 @@
+{
+  "input_sha256": "3971209751911fcfe13114c9f37bfc77ed41c5966933da1d8fdf31dbaee5b7ab",
+  "scope": "Offline overlays merged with public base, not live board selection",
+  "summary": {
+    "overlay": {
+      "distinct_nonempty": 30,
+      "missing": 0,
+      "unique_nonempty": 30
+    },
+    "overlay_oem": {
+      "distinct_nonempty": 30,
+      "missing": 0,
+      "unique_nonempty": 30
+    },
+    "merged_root_oem": {
+      "distinct_nonempty": 1,
+      "missing": 0,
+      "unique_nonempty": 0,
+      "values": {
+        "0x0": 30
+      }
+    },
+    "merged_model": {
+      "distinct_nonempty": 1,
+      "missing": 0,
+      "unique_nonempty": 0,
+      "values": {
+        "Meta Solvang": 30
+      }
+    },
+    "merged_board": {
+      "distinct_nonempty": 1,
+      "missing": 0,
+      "unique_nonempty": 0,
+      "values": {
+        "10024 0": 30
+      }
+    },
+    "product.hardware.sku": {
+      "distinct_nonempty": 27,
+      "missing": 3,
+      "unique_nonempty": 27
+    },
+    "hw.deviceid": {
+      "distinct_nonempty": 10,
+      "missing": 3,
+      "unique_nonempty": 3
+    }
+  },
+  "rows": [
+    {
+      "overlay": "solvang-sip-overlay.dtbo",
+      "overlay_oem": "0xff",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "",
+      "hw.deviceid": ""
+    },
+    {
+      "overlay": "solvang-sip2-overlay.dtbo",
+      "overlay_oem": "0xfe",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "",
+      "hw.deviceid": ""
+    },
+    {
+      "overlay": "solvang-ff-proto0.0.0-overlay.dtbo",
+      "overlay_oem": "0x30",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang FF P0.0",
+      "hw.deviceid": "P0_FF"
+    },
+    {
+      "overlay": "solvang-ff-proto0.1.0-overlay.dtbo",
+      "overlay_oem": "0x31",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang FF P0.1",
+      "hw.deviceid": "P0_FF"
+    },
+    {
+      "overlay": "solvang-ff-proto1.0.0-overlay.dtbo",
+      "overlay_oem": "0x35",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang FF P1.0",
+      "hw.deviceid": "P1_FF"
+    },
+    {
+      "overlay": "solvang-ff-proto1.1.0-overlay.dtbo",
+      "overlay_oem": "0x41",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang FF P1.1",
+      "hw.deviceid": "P1_FF"
+    },
+    {
+      "overlay": "solvang-ned-proto0.1.0-overlay.dtbo",
+      "overlay_oem": "0x32",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang NED 0.1.0",
+      "hw.deviceid": "DEV0"
+    },
+    {
+      "overlay": "solvang-ned-proto0.1.1-overlay.dtbo",
+      "overlay_oem": "0x33",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang NED 0.1.1",
+      "hw.deviceid": "DEV0"
+    },
+    {
+      "overlay": "solvang-ff-proto1.1.1-overlay.dtbo",
+      "overlay_oem": "0x42",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang FF P1.1.1",
+      "hw.deviceid": "P1_FF"
+    },
+    {
+      "overlay": "solvang-ff-proto1.1.2-overlay.dtbo",
+      "overlay_oem": "0x43",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang FF P1.1.2",
+      "hw.deviceid": "P1_FF"
+    },
+    {
+      "overlay": "solvang-ned-proto1.0.0-overlay.dtbo",
+      "overlay_oem": "0x36",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang ned P1.0.0",
+      "hw.deviceid": "DEV0"
+    },
+    {
+      "overlay": "solvang-ned-proto1.0.1-overlay.dtbo",
+      "overlay_oem": "0x37",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang ned P1.0.1",
+      "hw.deviceid": "DEV1"
+    },
+    {
+      "overlay": "solvang-ned-proto1.0.2-overlay.dtbo",
+      "overlay_oem": "0x38",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang ned P1.0.2",
+      "hw.deviceid": "DEV1"
+    },
+    {
+      "overlay": "solvang-benchtop-proto0.1-overlay.dtbo",
+      "overlay_oem": "0x34",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang NED 0.1.2",
+      "hw.deviceid": "DEV0"
+    },
+    {
+      "overlay": "solvang-benchtop-proto1.0.0-overlay.dtbo",
+      "overlay_oem": "0x39",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang benchtop 1.0.0",
+      "hw.deviceid": "DEV1"
+    },
+    {
+      "overlay": "solvang-benchtop-proto1.0.1-overlay.dtbo",
+      "overlay_oem": "0x40",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang benchtop 1.0.1",
+      "hw.deviceid": "DEV1"
+    },
+    {
+      "overlay": "solvang-benchtop-evt1.0.0-overlay.dtbo",
+      "overlay_oem": "0x44",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang EVT 1.0.0 BenchTop",
+      "hw.deviceid": "EVT_BenchTop"
+    },
+    {
+      "overlay": "solvang-ned-evt1.0.0-overlay.dtbo",
+      "overlay_oem": "0x45",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang EVT 1.0.0 NED",
+      "hw.deviceid": "EVT_NED"
+    },
+    {
+      "overlay": "solvang-ff-evt1.0.0-overlay.dtbo",
+      "overlay_oem": "0x46",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang EVT 1.0.0 FF",
+      "hw.deviceid": "EVT_FF"
+    },
+    {
+      "overlay": "solvang-ff-evt1.0.1-overlay.dtbo",
+      "overlay_oem": "0x47",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang EVT 1.0.1 FF",
+      "hw.deviceid": "EVT_FF"
+    },
+    {
+      "overlay": "solvang-ff-evt1.0.2-overlay.dtbo",
+      "overlay_oem": "0x48",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang EVT 1.0.2 FF",
+      "hw.deviceid": "EVT_FF"
+    },
+    {
+      "overlay": "solvang-ff-evt1.0.3-overlay.dtbo",
+      "overlay_oem": "0x49",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang EVT 1.0.3 FF",
+      "hw.deviceid": "EVT_FF"
+    },
+    {
+      "overlay": "solvang-smt-dvt-overlay.dtbo",
+      "overlay_oem": "0xfd",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "",
+      "hw.deviceid": ""
+    },
+    {
+      "overlay": "solvang-ff-dvt1.0.0-overlay.dtbo",
+      "overlay_oem": "0x4d",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang DVT 1.0.0 FF",
+      "hw.deviceid": "DVT_FF"
+    },
+    {
+      "overlay": "solvang-ff-dvt1.0.1-overlay.dtbo",
+      "overlay_oem": "0x4e",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang DVT 1.0.1 FF",
+      "hw.deviceid": "DVT_FF"
+    },
+    {
+      "overlay": "solvang-ff-dvt1.0.2-overlay.dtbo",
+      "overlay_oem": "0x4f",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang DVT 1.0.2 FF",
+      "hw.deviceid": "DVT_FF"
+    },
+    {
+      "overlay": "solvang-ned-dvt1.0.0-overlay.dtbo",
+      "overlay_oem": "0x4a",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang DVT 1.0.0 NED",
+      "hw.deviceid": "DVT_NED"
+    },
+    {
+      "overlay": "solvang-ned-dvt1.0.1-overlay.dtbo",
+      "overlay_oem": "0x4b",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang DVT 1.0.1 NED",
+      "hw.deviceid": "DVT_NED"
+    },
+    {
+      "overlay": "solvang-ned-dvt1.0.2-overlay.dtbo",
+      "overlay_oem": "0x4c",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang DVT 1.0.2 NED",
+      "hw.deviceid": "DVT_NED"
+    },
+    {
+      "overlay": "solvang-ff-pvt1.0.0-overlay.dtbo",
+      "overlay_oem": "0x50",
+      "merged_root_oem": "0x0",
+      "merged_model": "Meta Solvang",
+      "merged_board": "10024 0",
+      "product.hardware.sku": "Solvang PVT 1.0.0 FF",
+      "hw.deviceid": "PVT_FF"
+    }
+  ]
+}

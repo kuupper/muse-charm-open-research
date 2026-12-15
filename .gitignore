@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.zip
+*.tar.gz
+*.img
+*.ko
+*.bin
+*.mbn
+*.mdt
+*.apk
+*.apkm
