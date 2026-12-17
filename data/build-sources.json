@@ -1,0 +1,53 @@
+{
+  "catalog_repository": "ptrpaws/cocaine.trade",
+  "file": "firmwares.yaml",
+  "commit": "a1bdfb251c6abc654305d0d8d46037b4c858815b",
+  "sha256": "d7fbc65c7bdaa5ab25a8f6ab0cb29cdd3656769c019157425c731333092af084",
+  "rows": 845,
+  "incremental_lengths": {
+    "15": 40,
+    "16": 129,
+    "17": 676
+  },
+  "fingerprints": {
+    "literal_numeric_match": 816,
+    "dotted_equal_when_packed": 29
+  },
+  "kernel_repository": "facebookincubator/oculus-linux-kernel",
+  "branch_tips": {
+    "monterey": {
+      "branch": "oculus-quest-kernel-master",
+      "commit": "6929f734ce0e602018790ff3a52dc7bad646af60"
+    },
+    "hollywood": {
+      "branch": "oculus-quest2-kernel-master",
+      "commit": "5cbc7f6969214ac13a3cedab15d5000b482ff03a"
+    },
+    "seacliff": {
+      "branch": "oculus-quest-pro-kernel-master",
+      "commit": "d1138a2c13700d17ca2307abb7cbae8badebcfdb"
+    },
+    "eureka": {
+      "branch": "oculus-quest3-kernel-master",
+      "commit": "6252af3ad20beb43a73d3fd39f6a58081af73aa4"
+    },
+    "panther": {
+      "branch": "oculus-quest3s-kernel-master",
+      "commit": "a42ea99674ad0755d425d1ac3a77f94cd7bebf84"
+    }
+  },
+  "solvang_hypotheses": [
+    {
+      "kernel_label": "20000.4700.5520",
+      "kernel_commit": "3aeea8b288d2d93d8fdefa2be19d795468819870",
+      "candidate_number": "200000047005520",
+      "retail_incremental_verified": false
+    },
+    {
+      "kernel_label": "7876.2900.5520",
+      "kernel_commit": "0550ee4eabc5de038ed78e43db50b99b8b91e6b9",
+      "candidate_number": "78760029005520",
+      "retail_incremental_verified": false
+    }
+  ]
+}

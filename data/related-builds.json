@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-17",
+  "scope": "Public Android property files on other products. A missing literal is recorded as null. No running device state or signing identity was checked.",
+  "properties": [
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/facebook/greatwhite/plain/system/system/build.prop?h=greatwhite-user-14-UKQ1.250303.001-65394930092600080-release-keys",
+      "sha256": "63221103c5e25fb29d21a11e9a23945d660ca906c79ad6d60e88e72bda7674d9",
+      "ro_oem_unlock_supported": "1"
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/facebook/greatwhite/plain/odm/etc/build.prop?h=greatwhite-user-14-UKQ1.250303.001-65394930092600080-release-keys",
+      "sha256": "fb66a6bc731b32fd669d73b2eddad814c2a075f32eeb1187bc5de636592c090d",
+      "ro_oem_unlock_supported": "1"
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/facebook/greatwhite/plain/system/system/build.prop?h=greatwhite-user-14-UKQ1.241029.001-54940170441600080-release-keys",
+      "sha256": "ccb8b5e084fc53f36cb08e9c3cf68b1e5fe482f954cb19702d1ef23128a2d0e7",
+      "ro_oem_unlock_supported": "1"
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/facebook/greatwhite/plain/odm/etc/build.prop?h=greatwhite-user-14-UKQ1.241029.001-54940170441600080-release-keys",
+      "sha256": "ddfc15b2ff76696818a4c8cf7b1b9d5d16aa593167f25b8999965478eddb19c6",
+      "ro_oem_unlock_supported": "1"
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/oculus/panther/plain/system/system/build.prop?h=panther-user-12-SQ3A.220605.009.A1-464020121500610-release-keys",
+      "sha256": "91afd2bcae0d66177c23d3fb3fb39eebfb9523b57d70cf6bbca9e4374b6948cd",
+      "ro_oem_unlock_supported": "1"
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/oculus/panther/plain/odm/etc/build.prop?h=panther-user-12-SQ3A.220605.009.A1-464020121500610-release-keys",
+      "sha256": "b536e703f45fd9e1279d501192f1c772f62efe8f08538e53a244f92e829d5c3b",
+      "ro_oem_unlock_supported": null
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/oculus/eureka/plain/system/system/build.prop?h=eureka-user-12-SQ3A.220605.009.A1-49698210068300510-release-keys",
+      "sha256": "8d7ca3207c55a6341c21b9f74fc54689ac072ac783289800bcdbbdfa89002bbf",
+      "ro_oem_unlock_supported": "1"
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/oculus/eureka/plain/odm/etc/build.prop?h=eureka-user-12-SQ3A.220605.009.A1-49698210068300510-release-keys",
+      "sha256": "7d879427c5155f63470974606ba8d422f9205ad0f5b5eb95897a0dae4d8aed6e",
+      "ro_oem_unlock_supported": null
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/oculus/seacliff/plain/system/system/build.prop?h=seacliff-user-12-SQ3A.220605.009.A1-50065460038600330-release-keys",
+      "sha256": "c3891a3c41766df552a79dafb75dd4ddd81fe7f3816c4c163c29e8b33ef685a1",
+      "ro_oem_unlock_supported": "1"
+    },
+    {
+      "url": "https://dumps.tadiphone.dev/dumps/oculus/hollywood/plain/system/system/build.prop?h=hollywood-user-10-QQ3A.200805.001-24721900363900000-release-keys",
+      "sha256": "60821884fa517cf41ce0e61880684c43e705a29683dcb697ec291f5e1d66e5b4",
+      "ro_oem_unlock_supported": null
+    }
+  ]
+}

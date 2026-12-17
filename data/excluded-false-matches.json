@@ -1,7 +1,7 @@
 {
-  "checked_date": "2026-12-12",
-  "target_excluded_against": "Retail Meta Muse Charm (6VA / solvang / SW6100 / Android 16 / build 20000.4700.5520)",
-  "note": "Projects and archive entries below share similar names, circular UI aesthetics, or Muse ecosystem terminology, but target unrelated hardware and cannot be flashed to retail 6VA.",
+  "last_updated": "2026-12-17",
+  "target_excluded_against": "Retail Meta Muse Charm (6VA / solvang / reported software 20000.4700.5520)",
+  "note": "Entries checked across the December surveys. Similar names and Muse ecosystem references do not establish a 6VA firmware target.",
   "false_matches": [
     {
       "identifier": "facebookincubator/muse-gadget-sdk",
@@ -68,6 +68,24 @@
       "url": "https://storage.googleapis.com/play_public/supported_devices.html",
       "actual_hardware": "Motorola MB502 and HP Slate 7 VoiceTab Ultra",
       "reason_excluded": "Legacy devices reusing the model name Charm."
+    },
+    {
+      "identifier": "samyeei/Muse-charm-mosaico",
+      "url": "https://github.com/samyeei/Muse-charm-mosaico",
+      "actual_hardware": "ESP-S31 Mosaico",
+      "reason_excluded": "A recovery label here refers to a separate microcontroller project."
+    },
+    {
+      "identifier": "serrebidev/musecharm",
+      "url": "https://github.com/serrebidev/musecharm",
+      "actual_hardware": "Windows PC",
+      "reason_excluded": "Examined MuseCharm.zip releases contained Windows files."
+    },
+    {
+      "identifier": "HEPOSHEIKKI/Solvang-App",
+      "url": "https://github.com/HEPOSHEIKKI/Solvang-App",
+      "actual_hardware": "Android app",
+      "reason_excluded": "Unrelated Estonian-language app with the same name as the product codename."
     }
   ]
 }

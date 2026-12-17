@@ -44,3 +44,13 @@ All QEMU boots used Google's development UEFI bootloader (`gbl_aarch64_dev.efi`)
 1. **Minimal kernel boot verification (two clean runs):** Booted `Image` (`e4678b3a...c905`) to PID 1, verified `getpid() == 1` and `uname()`, printed `LAB PID=1 Linux 6.12.69-android16-6-maybe-dirty-4k aarch64 userspace OK`, and shut down cleanly ([data/lab-boot.log](../data/lab-boot.log)).
 2. **Vendor core module boot (two clean runs):** Loaded **17 of 17** selected modules (`sdhci-msm`, `dwc3-msm`, `smp2p`, and 14 dependencies) and confirmed `/proc/modules` reported `Live` before poweroff.
 3. **Peripheral + synthetic I/O boot (two clean runs):** Initial run loaded 62 of 65 modules due to an unsigned intermediate common battery driver failing protected-symbol checks; running `modules_install` into a clean temporary directory resolved all symbols. Two final runs loaded **65 of 65 modules** (`Live`, no panics or oopses), committed a synthetic **466x466 @ 60 Hz** VKMS mode with vblank events, captured synthetic QEMU USB tablet evdev press/release events, and recorded **9,600 active frames of 48 kHz 16-bit stereo PCM** through a virtual USB audio device (matching `~0.94117` mixer gain within integer truncation).
+
+## December 16 guest isolation checks
+
+A follow-up used the same ARM64 lab kernel (SHA-256 `e4678b3aca5a155f6141c07cfae07d89363d3cabbc83c8813205524110b9c905`) with two minimal disposable startup filesystems. The embedded kernel configuration matched the saved build configuration byte for byte. Six QEMU boots completed, three per configuration, without network interfaces or physical device mappings.
+
+- The worker ran as UID and GID 65534, without supplementary groups or capabilities. It had `NoNewPrivs=1` and seccomp filter mode 2. Its local pipe and system call checks passed.
+- The stricter configuration enabled mandatory module signature enforcement before starting the worker and confirmed the setting by reading it back. This tests the setting. No driver authentication result follows from it.
+- Both minimal guests ran with permissive SELinux and lacked an Android security policy. Keep them for lab use. No retail SELinux setting, process privileges or runtime enforcement policy was measured.
+
+These results describe historical QEMU experiments. The repository's Python tests check published evidence and parsers without rebuilding or booting Linux.

@@ -1,0 +1,43 @@
+{
+  "source_manifest": {
+    "source": "https://git.codelinaro.org/api/v4/projects/29372/repository/files/KERNEL.PLATFORM.5.0.r24-04600-kernel.0.xml/raw?ref=release",
+    "sha256": "4987e1d06db77d54236c0ca7f636ccfb3fadccf4e038c8d4b5033c67d8bbc4a5",
+    "bytes": 15969,
+    "projects": 55,
+    "edk2": [
+      "0e0d47cbebd5cbb37da212d80fd6fe122fbb7a5a"
+    ],
+    "mentions_solvang": false
+  },
+  "android_catalog": {
+    "source": "https://codeload.github.com/mouseos/ota-archive/zip/232f083d2d92fbe04fc0a4a8d142786a39b809a4",
+    "revision": "232f083d2d92fbe04fc0a4a8d142786a39b809a4",
+    "sha256": "000ae1efdc44eb4c9fdbbc722afbc41d565d0be3d7b51a07586be1e898262207",
+    "record_hosts": {
+      "android.googleapis.com": 3035,
+      "ota.googlezip.net": 405
+    },
+    "count": 3440,
+    "note": "Counts of metadata records by download hostname, without visiting the downloads."
+  },
+  "display_header": {
+    "date": "2026-12-17",
+    "archive": "https://cocaine.trade/Ray-Ban_Display_firmware",
+    "file": "greatwhite_65394930092600080.zip",
+    "range": "bytes 0-131071/1439273084",
+    "sha256": "1cb0ddf015c980b9486b7e8454d7967092e68b083ff76796bc18009e060820c2",
+    "manifest_bytes": 97191,
+    "manifest_sha256": "879c6db6caa3728885623a1b45df04310547c9179302fa4e7149b87921a7cc2a",
+    "device": [
+      "greatwhite"
+    ],
+    "role": "no_solvang_reference",
+    "partitions": 33,
+    "recovery_size": 104857600,
+    "abl_listed": true,
+    "within": 14,
+    "unknown": 19,
+    "oversized": [],
+    "signed_content_verified": false
+  }
+}

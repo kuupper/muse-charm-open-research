@@ -6,14 +6,14 @@ This note examines whether a locked retail `6VA` Charm can accept an owner-contr
 
 **No owner-key enrollment or unlock authorization is verified for retail `6VA`.** Physical checks returned `unlocked=no`, `get_unlock_ability=0`, and `secure=yes`, while public kernel build rules use upstream test keys (`testkey_rsa4096.pem`) that grant no trust on retail hardware.
 
-## Verified Boot rules vs. Pixel reference behavior
+## AOSP rules and the Pixel implementation
 
 In AOSP's [Verified Boot device-state specification](https://source.android.com/docs/security/features/verifiedboot/device-state#user-settable-root-of-trust), user-settable root of trust (`avb_custom_key`) is **optional** for OEMs. Where implemented (as documented in Google's Pixel 2 and later section of [`external/avb/README.md`](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/external/avb/README.md#L1137-L1157)):
 
-- Flashing or erasing `avb_custom_key` **works only in the `UNLOCKED` state**.
+- Flashing or erasing `avb_custom_key` requires the **`UNLOCKED` state**.
 - Once an owner key is enrolled and the bootloader is re-locked, every boot using that custom key displays a mandatory **YELLOW warning screen** ([Verified Boot boot flow](https://source.android.com/docs/security/features/verifiedboot/boot-flow)).
 
-That documentation describes Google's Pixel reference implementation, not a guarantee that Solvang implements `avb_custom_key`. With `unlocked=no` and `get_unlock_ability=0`, a retail unit would first need either a supported unlock path (`get_unlock_ability=1`) or a manufacturer-signed developer release enabling owner unlock.
+The Pixel implementation gives no guarantee that Solvang implements `avb_custom_key`. With `unlocked=no` and `get_unlock_ability=0`, the standard unlock path is currently unavailable on this unit.
 
 ## Audit of `oculus-linux-kernel` AVB and init code
 
@@ -34,22 +34,43 @@ Additional source checks across **179,229 text paths** (excluding symlinks, bina
 - **Signing in Kleaf build rules:** [`android_build.bzl`](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/soc-repo/kleaf-scripts/android_build.bzl#L186-L196) and [`avb_boot_img.bzl`](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/soc-repo/kleaf-scripts/avb_boot_img.bzl#L7-L46) sign generated boot images using `//tools/mkbootimg:gki/testdata/testkey_rsa4096.pem` and placeholder `androidboot` metadata (`os_version:13`, `2023-05-05`). These are local build-time defaults and do not confer retail trust.
 - **`cert.rs` optional authenticated unlock:** Upstream `kernel_platform/external/avb/rust/src/cert.rs` includes generic AVB authenticated unlock types, with zero wiring or Solvang usage in published source. ("unlock bootloader" hits elsewhere in the tree belong to Atmel touchscreen controller drivers.)
 
-## Historical Meta precedent (Oculus Go)
+## What is present in the bootloader build graph?
 
-Meta previously unlocked an otherwise retail-locked Qualcomm Android headset (`Oculus Go`, codename `Pacific`) on October 21, 2021 ([Unlocking Oculus Go](https://developers.meta.com/vr/blog/unlocking-oculus-go/)). That official workflow required:
+The public [Solvang target](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/soc-repo/kleaf-scripts/targets/solvang.bzl#L49-L59) invokes a [common Android rule](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/soc-repo/kleaf-scripts/android_build.bzl#L117-L120) referencing EDK2 targets. An output permission pattern for `LinuxLoader*` applies to the kernel distribution. [ABL has a separate distribution rule](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/soc-repo/kleaf-scripts/abl.bzl#L11-L18). The 183,328-entry public kernel snapshot lacks the referenced bootloader tree and a production Solvang ABL or XBL image. The readout's `kernel=uefi` is consistent with this family.
 
-1. Meta publishing a signed `unlocked_build.zip` package installed via `adb sideload unlocked_build.zip`.
-2. Running `fastboot oem unlock` (wiping all data, permanently ending OTA updates, and showing a persistent boot warning if `boot.img` lacked an Oculus signature).
+Qualcomm's [KERNEL.PLATFORM.5.0.r24-04600-kernel.0 manifest](https://git.codelinaro.org/api/v4/projects/29372/repository/files/KERNEL.PLATFORM.5.0.r24-04600-kernel.0.xml/raw?ref=release) lists 55 projects and pins EDK2 at `0e0d47cbebd5cbb37da212d80fd6fe122fbb7a5a`. It contains no Solvang name. [Source checks](../data/source-checks.json) record the XML digest. The reference restricts operations while locked. The production revision, enabled features and any vendor policy changes remain unknown.
 
-No equivalent `unlocked_build.zip` or developer-unlock post exists for Muse Charm (`6VA`) across `developers.meta.com`, `meta` GitHub repositories, or `facebookincubator` repositories.
+An ARM64 layout check of Qualcomm's [DeviceInfo structure](https://git.codelinaro.org/api/v4/projects/12946/repository/files/QcomModulePkg%2FInclude%2FLibrary%2FDeviceInfo.h/raw?ref=KERNEL.PLATFORM.5.0.r24-04600-kernel.0) measured 3,344 bytes with either setting of `AUTO_VIRT_ABL`, assuming natural alignment, byte-sized BOOLEAN and CHAR8, and eight-byte UINTN. Fitting inside the measured 4,096-byte `devinfo` partition cannot identify its contents.
 
-## Missing bootloader source and Fastboot readback limits
+The kernel tree also includes [userspace Fastboot code](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/system/core/fastboot/device/commands.cpp#L752-L759). Its lock checks restrict writes, changes of active slot and readback. The [partition filter](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/system/core/fastboot/device/commands.cpp#L897-L901) covers vendor boot images. The physical menu reported `is-userspace=no`, so this code cannot establish what the running bootloader implements.
 
-- **Absent ABL / bootloader source:** While [`abl.bzl`](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/soc-repo/kleaf-scripts/abl.bzl#L11-L13) and `build_with_bazel.py` reference `//bootable/bootloader/edk2:<target>_abl`, `//bootable/libbootloader:gbl_efi_dist`, and `vm-bootloader/gvm-pilsplitter.sh`, none of those directories exist in the `183,328`-path GPL snapshot. Generic Arm Trusted Firmware (`sc7180`/`sc7280`) and AOSP `system/core/fastboot` sources are present, not Charm's shipped `ABL` or `XBL`.
-- **Userspace `fastboot` `fetch` limits:** In [`system/core/fastboot/device/commands.cpp`](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/system/core/fastboot/device/commands.cpp#L752-L759), readback rejects locked devices and restricts [`vendor_boot` partition reads](https://github.com/facebookincubator/oculus-linux-kernel/blob/3aeea8b288d2d93d8fdefa2be19d795468819870/kernel_platform/system/core/fastboot/device/commands.cpp#L897-L901) (`vendor_boot`, `vendor_boot_a`, `vendor_boot_b`) to debuggable/unlocked `fastbootd` targets, never exporting the bootloader itself.
+## Build capability, permission and lock state
 
-## What would change this conclusion
+| Question | What we know on Solvang |
+|---|---|
+| Does the Android build declare OEM unlocking support? | `ro.oem_unlock_supported` is unknown. The kernel source, public overlays and existence of an `frp` partition do not settle the runtime properties. |
+| Is standard unlocking allowed now? | All seven [saved permission readings](../data/fastboot-dec16.json) were zero. [AOSP](https://source.android.com/docs/core/architecture/bootloader/locking_unlocking) requires permission before the standard unlock request can proceed. |
+| Is the device already unlocked? | `unlocked=no`, including the later general readout. |
+| Can the owner enroll a signing key? | No public 6VA enrollment procedure or retail evidence found. |
 
-1. A documented retail `6VA` OEM unlock toggle (or confirmed `Build.java` / Settings flow yielding `get_unlock_ability=1`).
-2. An official Meta-signed unlock or developer build for `6VA`.
-3. A verified retail hardware attestation (`SelfSigned` / `YELLOW` boot state with matching owner key digest) demonstrating owner-key enrollment on locked hardware.
+The published overlays include hardware identifiers. No production system, vendor or ODM property set, complete Android product configuration, or matching target-files package was recovered. The [Qualcomm comparison and Android source trail](ANDROID_SOURCE_TRAIL.md) show which defaults we could trace and where the release evidence ends.
+
+### Comparison with six Android builds on other hardware
+
+We checked ten public property files. The [URLs, SHA-256 digests and literal results](../data/related-builds.json) allow independent comparison. These are third-party copies. The digests identify the bytes checked. We did not authenticate their vendor signing lineage or measure those devices.
+
+| Product | Sampled system files | `ro.oem_unlock_supported` in system | Additional ODM observations |
+|---|---:|---|---|
+| Ray-Ban Display (`greatwhite`), Android 14 | 2 | `1` in both | `1` in both |
+| Quest 3S (`panther`), Quest 3 (`eureka`), Quest Pro (`seacliff`), Android 12 | 3 | `1` in all three | No literal in the sampled panther and eureka ODM files |
+| Quest 2 (`hollywood`), Android 10 | 1 | Absent | No file assessed |
+
+An absent literal in one file leaves the effective runtime value unresolved. A value of `1` still leaves the permission, user interface and bootloader decision to establish. The [VINTF model](https://source.android.com/docs/core/architecture/vintf/objects) also permits multiple manifest fragments. A search of a single vendor manifest cannot rule out an OEM lock service.
+
+A separate static comparison reported a different command set in a Display bootloader. We could not independently reproduce that binary comparison from the saved checks. The physical Charm answered the standard permission query. This is stronger evidence for that particular behavior than an analogy to another product.
+
+## Historical precedent and remaining evidence
+
+[Oculus Go](https://developers.meta.com/vr/blog/unlocking-oculus-go/) received a product-specific signed developer release in October 2021. We found no comparable documented release for 6VA. The Go package belongs to another device.
+
+A supported retail developer release, documented 6VA owner-key policy or independently attributable owner enrollment result could change this assessment. Any installation still needs a [verified recovery procedure](STOCK_RECOVERY_AND_OTA.md). No unlock, key enrollment or boot experiment was performed on the retail unit.
