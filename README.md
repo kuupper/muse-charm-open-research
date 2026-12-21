@@ -20,6 +20,7 @@ Public findings from one retail Muse Charm, the published kernel source and an A
 | Which build should we look for? | `200000047005520` is a **predicted** search term. A cross-check matched 236 of 302 distinct Quest kernel labels to catalog numbers. | [Version study](docs/BUILD_NUMBERS.md) · [Observations](data/build-numbers.csv) |
 | Which board is inside? | The 30 published overlays form seven profiles. A new PVT overlay in the second source release gives another candidate. The exact board remains unresolved. | [Boards, photographs and firmware](docs/BOARD_PROFILES_AND_FIRMWARE.md) |
 | Can Linux run? | Linux 6.12.69 reached PID 1 in ARM64 QEMU. The lab built 338 modules and loaded a selected set of 65 in its peripheral test. A custom OS has yet to boot on the retail unit. | [Kernel and QEMU](docs/KERNEL_AND_QEMU_LAB.md) · [Lab log](data/lab-boot.log) |
+| Does a second unit agree? | Yes. An independent retail unit on `20000.7650.5520` matched all 117 published fields, reported 103 partition names and read the third boot-menu row as `Power off`. | [Second unit](docs/SECOND_UNIT_DEC21.md) |
 | What works on stock software? | Bluetooth audio and two-way media controls worked. A saved photo did not expose shared USB storage. Community web apps demonstrate a separate execution path. | [Stock Android and community tests](docs/STOCK_ANDROID_AND_COMMUNITY.md) |
 
 ## Reproduce the offline checks

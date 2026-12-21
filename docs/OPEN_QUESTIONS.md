@@ -12,7 +12,7 @@ A delta naming the current build as its **source** can help identify the install
 
 The [47 reported entries](../data/partitions.csv) include two recovery slots. We need evidence of a supported installation environment, how it is reached if Android fails, which signed packages it accepts and which partitions it restores. An Android factory reset establishes none of those points. A recovery file by itself would help offline study.
 
-A previously captured, redacted label for the unreadable third boot-menu row would settle the UI question. There is no need to enter a menu, change slots or test a reset to contribute. Preserve the known bootable slot on the studied unit.
+A [second unit](SECOND_UNIT_DEC21.md) read the third boot-menu row as `Power off` on December 21. There is no need to enter a menu, change slots or test a reset to contribute. Preserve the known bootable slot on the studied unit.
 
 ## 3. Can a retail owner authorize a different image?
 

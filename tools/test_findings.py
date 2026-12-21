@@ -67,6 +67,21 @@ class Findings(unittest.TestCase):
         for name in previous.keys() & current.keys():
             self.assertEqual(previous[name].lower(), current[name], name)
 
+    def test_second_unit(self):
+        second = read_json("fastboot-dec21-unit2.json")
+        values = second["getvar_all"]
+        self.assertEqual(len(values), second["getvar_all_fields"])
+        names = {k.split(":", 1)[1] for k in values if k.startswith("partition-size:")}
+        self.assertEqual(len(names), second["partition_names"])
+        self.assertEqual(len(names), 103)
+        first = read_json("fastboot-dec16.json")["standard_readout"]["values"]
+        for name, value in first.items():
+            self.assertEqual(values[name].lower(), value, name)
+        self.assertEqual(second["permission"]["get_unlock_ability"], 0)
+        self.assertEqual(values["unlocked"], "no")
+        for name in ("serialno", "boardserialno"):
+            self.assertEqual(values[name], "[redacted]")
+
     def test_partition_bytes(self):
         values = read_json("fastboot-dec16.json")["standard_readout"]["values"]
         parts = rows("partitions.csv")
